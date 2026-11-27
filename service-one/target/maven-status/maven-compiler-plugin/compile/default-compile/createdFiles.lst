@@ -1,0 +1,8 @@
+ru\lab6\serviceone\service\AggregationService.class
+ru\lab6\serviceone\web\MessageController.class
+ru\lab6\serviceone\web\MessageResponse.class
+ru\lab6\serviceone\client\ServiceTwoClient.class
+ru\lab6\serviceone\config\FeignLoggingConfig.class
+ru\lab6\serviceone\client\ServiceTwoFallback.class
+ru\lab6\serviceone\ServiceOneApplication.class
+ru\lab6\serviceone\config\FeignLoggingConfig$1.class
